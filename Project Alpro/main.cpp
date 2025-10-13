@@ -15,7 +15,7 @@ int main(){             // Fungsi utama program
     do{  // Loop utama agar program terus berjalan sampai pengguna memilih keluar
         cout << "\n====PENDAFTARAN LOMBA====\n" << endl;
         cout << "1. Daftar Peserta\n2. Lihat Rekap\n3. Keluar" << endl;
-        cout << "Masukkan Pilihan Anda (1-3): ";
+        cout << "\nMasukkan Pilihan Anda (1-3): ";
         cin >> pilihan;  // Input pilihan menu dari pengguna
 
         if (pilihan == 1){  // Jika memilih menu daftar peserta
@@ -38,10 +38,10 @@ int main(){             // Fungsi utama program
                 cout << "Kategori Dewasa\n";
             }else {
                 cout << "Umur tidak valid\n";
-            }
+            }total++
 
 
-            cout << "Masukan Kelamin Peserta\n(1. Laki-laki, 2. Perempuan) : ";
+            cout << "\nMasukan  Jenis Kelamin Peserta\n(1. Laki-laki, 2. Perempuan) : ";
             cin >> kelamin; // Input jenis kelamin peserta
 
             if (kelamin == 1){
@@ -100,3 +100,4 @@ int main(){             // Fungsi utama program
 
     return 0;  // Akhiri program
 }
+
