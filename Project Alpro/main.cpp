@@ -38,7 +38,7 @@ int main(){             // Fungsi utama program
                 cout << "Kategori Dewasa\n";
             }else {
                 cout << "Umur tidak valid\n";
-            }total++
+            }total++;
 
 
             cout << "\nMasukan  Jenis Kelamin Peserta\n(1. Laki-laki, 2. Perempuan) : ";
@@ -100,4 +100,5 @@ int main(){             // Fungsi utama program
 
     return 0;  // Akhiri program
 }
+
 
